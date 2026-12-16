@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "A world clock that rotates through the major cities of the world: the city now in view, its local time, its date and how far ahead or behind it is, and that city's current weather (condition and temperature). It moves to the next city by itself every few minutes.",
+  "asked": "a world clock that rotates from every major city in the world and shows what time it is and the weather there as it rotates",
+  "theme": false,
+  "build": "weather",
+  "things": ["a row of airport clocks with city names under them", "a departures board with flipping letters", "a globe with a day-night line", "a time zone map strip", "a hotel lobby clock wall", "a weather station dial"],
+  "ideas": [
+    {
+      "name": "Lobby clock wall",
+      "body": "One large city clock as a hotel lobby has them: a flat dial with a thin hour arc, the city name above in bold, the time large under the dial, the weather as a duotone icon and a short line. The next cities stand as a row of small names with their times.",
+      "holds": "the dial and the time show the hour there, the icon and line the weather, the city name which city; the row shows what comes next",
+      "detail": "no map, no globe, no flags",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #2B5BA3, #F4F4F4, #121419",
+      "type": "rounded",
+      "rows": "city name in semibold, time and temperature in gray after it",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Departures board",
+      "body": "A dark board with rows like an airport departures board: city, time, weather. The city in view is the first row, large; the rest follow in rows.",
+      "holds": "each row holds city, time and weather; the top row is the city in view",
+      "detail": "no flipping letters, no yellow on black of an airport brand",
+      "own": false,
+      "ground": "#15181E, #F2F2F2, #FFC53D, #232833, #15181E",
+      "type": "default",
+      "rows": "city, then time and weather in one line",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Sky card",
+      "body": "The whole card takes the sky of that city: blue by day, deep navy at night, orange at dusk. The city name, time and weather stand in white on it.",
+      "holds": "the ground color tells day or night there, the texts the time and weather",
+      "detail": "no clouds drawn, no scenery",
+      "own": true,
+      "ground": "#2B5BA3, #FFFFFF, #FFD157, #1A2E5A, #0E1B36",
+      "type": "rounded",
+      "rows": "city and time in white, weather in a lighter white",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Ink and one color",
+      "body": "White card, the city name in ink, the time large, the weather in gray, one blue icon for the weather, the next cities as a gray line.",
+      "holds": "texts hold time, date and weather; the icon the condition",
+      "detail": "no dial",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #2B5BA3, #6B6B6B, #121212",
+      "type": "default",
+      "rows": "city name, then time and temperature",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

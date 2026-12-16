@@ -1,0 +1,67 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "One chess endgame or middlegame drill position on a board, with whose move it is and the task (win or draw); a button that shows the plan, and a button for the next drill. The user already has solid openings and wants middlegame planning and endgame technique.",
+  "asked": "",
+  "theme": true,
+  "build": "word",
+  "things": [
+    "the 8x8 board of light and dark squares",
+    "the pieces as diagram glyphs",
+    "a clock",
+    "a scoresheet",
+    "the king in the corner",
+    "a passed pawn"
+  ],
+  "ideas": [
+    {
+      "name": "Diagram board",
+      "body": "A chess diagram as in a book: cream and walnut squares, pieces as black diagram glyphs. The board is the hero, the task line stands beside or under it, two buttons below.",
+      "holds": "the board shows the position, the task line says whose move and the goal, the plan text appears on a tap",
+      "detail": "no coordinates, no 3D pieces, no wood texture",
+      "own": true,
+      "ground": "#FFFFFF, #1A1A1A, #B08A5A, #E8D5B0, #1C1917",
+      "type": "default",
+      "rows": "the drill's name in semibold over its task line in gray",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Green club board",
+      "body": "A tournament green-and-cream vinyl board on white, pieces as glyphs, the name of the drill above, buttons below.",
+      "holds": "the board the position, the title the goal",
+      "detail": "no clock, no scoresheet",
+      "own": true,
+      "ground": "#FFFFFF, #1A1A1A, #6E8F5E, #EEEED2, #1C1917",
+      "type": "default",
+      "rows": "name over task",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Scoresheet",
+      "body": "A scoresheet look: ruled lines, the moves of the plan written in, a small board at the side.",
+      "holds": "the lines hold the plan's moves, the small board the position",
+      "detail": "no large board",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #2B5BA3, #F4F4F4, #1C1917",
+      "type": "default",
+      "rows": "a numbered move per line",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Ink and one color",
+      "body": "White card, the drill's name and task in ink, the plan in gray, a small board in two grays, buttons at the bottom.",
+      "holds": "the board the position, the texts the task and plan",
+      "detail": "no color on the board",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #2B5BA3, #F4F4F4, #1C1917",
+      "type": "default",
+      "rows": "name over task",
+      "fit": 4,
+      "calm": true
+    }
+  ],
+  "ownLook": true
+}

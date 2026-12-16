@@ -1,0 +1,11 @@
+{"at": "2026-12-16T02:50:00Z", "items": [
+ {"client": "Harbor Logistics", "policy": "Commercial auto", "carrier": "Travelers", "date": "2026-12-20", "url": "https://example.com/policies/1"},
+ {"client": "Northside Dental Group", "policy": "Professional liability", "carrier": "Hartford", "date": "2027-01-04", "url": ""},
+ {"client": "Bluebird Cafe", "policy": "BOP", "carrier": "Liberty Mutual", "date": "2027-01-15", "url": "https://example.com/policies/3"},
+ {"client": "Summit Roofing", "policy": "Workers comp", "carrier": "AmTrust", "date": "2027-02-01", "url": ""},
+ {"client": "Lakeview Apartments", "policy": "Property", "carrier": "Chubb", "date": "2027-02-18", "url": ""},
+ {"client": "Pioneer Freight", "policy": "Cargo", "carrier": "Great American", "date": "2027-03-10", "url": ""},
+ {"client": "Green Acres Farm", "policy": "Farm package", "carrier": "Nationwide", "date": "2027-04-02", "url": ""},
+ {"client": "Metro Fitness", "policy": "General liability", "carrier": "Hiscox", "date": "2027-05-12", "url": ""},
+ {"client": "Oak Street Bakery", "policy": "BOP", "carrier": "Hartford", "date": "2027-06-30", "url": ""}
+]}
