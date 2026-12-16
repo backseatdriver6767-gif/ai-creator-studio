@@ -1,0 +1,20 @@
+{"skill": "c088a724.9a4cc26e", "harness": "1.1", 
+  "name": "Prague Orloj Clock",
+  "prompt": "Build me a widget for my iPhone. Have the clock be old school Prague tower clock in old town square.",
+  "look": {
+    "level": 3,
+    "style": "Roman ring",
+    "idea": "The time, on a dial like the Prague Orloj",
+    "hero": "A gold Roman ring dial, the numerals drawn as strokes, with a sun disk on the hour arc; the exact time beside or inside it",
+    "archetype": "ring",
+    "palette": "gold ink on near-black, the sky disk blue by day, amber at twilight, black at night",
+    "type": "default, time bold; the Roman numerals are strokes of one Path"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": 1 }
+  ]
+}

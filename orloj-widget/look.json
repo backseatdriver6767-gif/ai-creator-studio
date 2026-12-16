@@ -1,0 +1,66 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "The current time, readable at a glance, in the style of the Prague Orloj (the astronomical clock in Old Town Square): the hour on the clock's ring, the exact time in words, the date, and whether it is day, dusk, dawn or night.",
+  "asked": "old school Prague tower clock in Old Town Square",
+  "theme": true,
+  "build": "word",
+  "things": [
+    "the 24-hour outer ring with gold Schwabach numerals on black",
+    "the Roman numeral I to XII ring",
+    "the golden sun hand pointing at the hour",
+    "the astronomical dial, blue by day, orange at twilight, black at night",
+    "the zodiac ring and the calendar dial below",
+    "the moon ball, half gold, half black"
+  ],
+  "ideas": [
+    {
+      "name": "Astronomical dial",
+      "body": "Near-black ground. A gold 24-hour ring of numerals around a round dial whose field is blue by day, orange at dawn and dusk, black at night. A gold sun hand points at the hour. The exact time stands in gold serif in the middle.",
+      "holds": "ring and sun hand show the hour, the field color shows day, twilight or night, the center text shows the exact time, the line under the dial the date; large adds the zodiac sign and the Old Bohemian hour counted from Prague's sunset",
+      "detail": "no ornaments, no figures, no gilt rim, no moon mechanism, no minute hand (the real dial has none)",
+      "own": true,
+      "ground": "#120F0B, #D9B45A, #2B5BA3, #C9622B, #0A0A0A",
+      "type": "default",
+      "rows": "a date line and a line of the Old Bohemian hour and zodiac sign, gold on black",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Roman ring",
+      "body": "Parchment cream ground. A dark brown ring of Roman numerals I to XII with a small gold disk at the current hour. The time in large dark serif below the ring.",
+      "holds": "the gold disk marks the hour, the text gives the exact time, a short line gives the date",
+      "detail": "no 24-hour ring, no colored sky, no hands",
+      "own": false,
+      "ground": "#F1E6CF, #3A2C1E, #C9A24A, #8B3A2F, #1C1712",
+      "type": "serif",
+      "rows": "date and day name in dark brown, small",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Calendar dial",
+      "body": "Deep green ground like the Orloj's lower calendar dial. A ring of 12 month segments in alternating gold and bronze, a pointer at today's date. The time stands above the ring in gold.",
+      "holds": "the pointer shows the day of the year, the ring the month, the text the time",
+      "detail": "no saints, no paintings of the months, no zodiac figures",
+      "own": true,
+      "ground": "#163A2A, #D9B45A, #8C6A2A, #F1E6CF, #0B1F16",
+      "type": "default",
+      "rows": "month and day in gold, the time in cream",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Ink and gold",
+      "body": "White card. The time in large serif in near-black, a thin gold arc from 12 o'clock to the current hour as the only shape, the date in gray below.",
+      "holds": "the arc shows how far the hour has come, the text the exact time and the date",
+      "detail": "no ring of numerals, no sky, no hand",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #B8922E, #6B6B6B, #121212",
+      "type": "serif",
+      "rows": "date in gray, zodiac in gold",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
