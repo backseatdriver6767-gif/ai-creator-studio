@@ -1,0 +1,26 @@
+{"skill": "c088a724.29760614", 
+  "harness": "1.1",
+  "name": "Chalkboard Quotes",
+  "prompt": "Create me a widget that rotates through cool, inspirational, or motivational sentences or quotes. Pull from a large database and pre-fill all of it, rotating pretty quickly so that every time I look at the home screen there's a different quote on. When I'm not looking it doesn't rotate through them so I don't miss any good ones.",
+  "look": {
+    "level": 2,
+    "style": "Chalkboard",
+    "idea": "One quote at a time, with who said it",
+    "hero": "The quote, bold, in white on slate",
+    "archetype": "headline",
+    "palette": "slate ground, white words, chalk-yellow author line and rule",
+    "type": "default, quote bold, author semibold in yellow"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "asked",
+      "words": "rotating pretty quickly so that every time I look at the home screen there's a different quote on",
+      "every": 10
+    }
+  ]
+}
