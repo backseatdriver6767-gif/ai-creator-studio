@@ -1,0 +1,59 @@
+{
+  "level": 2,
+  "use": "office",
+  "core": "The next insurance renewals and policy deadlines the user is tracking: for each, the client or policy name, the renewal date and the days left, colored by urgency, each row a link to the account where there is one. The list comes from the user, who tells Claude the renewals in chat.",
+  "asked": "",
+  "theme": false,
+  "build": "holidays",
+  "things": ["a policy declarations page", "a calendar with the renewal date circled", "a countdown of days", "a binder tab with the client name", "a stamp that says renewed", "a timeline of the next 90 days"],
+  "ideas": [
+    {
+      "name": "Countdown rows",
+      "body": "White card. Each renewal is a row: a chip with the days left at the left, in the accent when under 30 days and red when under 7, then the client and policy name over the date. The nearest renewal is the hero at the top with its count large.",
+      "holds": "the chip holds the days left, the row the name and date, the hero the nearest one",
+      "detail": "no calendar grid, no stamps",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1E6FB8, #F4F4F4, #1B1D22",
+      "type": "default",
+      "rows": "days chip, then name in semibold over the date in gray",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "90-day timeline",
+      "body": "A horizontal line of the next 90 days with a dot per renewal, today at the left; the rows of renewals below it in date order.",
+      "holds": "the dots on the line show when, the rows what",
+      "detail": "no chips",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1E6FB8, #F4F4F4, #1B1D22",
+      "type": "default",
+      "rows": "name over date and days left",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Binder tabs",
+      "body": "Rows that look like binder tabs: each client's name on a tab in a soft tint, the renewal date on it; the nearest one in the accent.",
+      "holds": "each tab is one renewal; its tint the urgency",
+      "detail": "no countdown chip",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1E6FB8, #EEF3F8, #1B1D22",
+      "type": "default",
+      "rows": "a tab with name and date",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Ink and one color",
+      "body": "White card, ink and gray text, the days left as a plain number at the right of each row, one blue icon of a calendar.",
+      "holds": "rows hold name, date and days",
+      "detail": "no chips, no line",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1E6FB8, #F4F4F4, #1B1D22",
+      "type": "default",
+      "rows": "name over date, days at the right",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

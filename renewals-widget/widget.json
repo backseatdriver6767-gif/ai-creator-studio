@@ -1,0 +1,32 @@
+{
+ "skill": "c088a724.2c47fceb",
+ "harness": "1.1",
+ "name": "Renewal Radar",
+ "prompt": "An insurance renewal radar: the next policy renewals, how many days are left, a color for how urgent each is, and a link to each policy. The list comes from chat.",
+ "look": {
+  "level": 2,
+  "style": "Countdown rows",
+  "idea": "Which renewal comes next, and how many days are left",
+  "hero": "The days left, on a colored sign, under the client's name",
+  "archetype": "color-coded list",
+  "palette": "white card, blue accent, amber and red signs for urgency",
+  "type": "default, client names semibold, days bold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "inferred",
+   "words": "insurance renewal list from chat"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"skill": "c088a724.4e58934b", "harness": "1.1", 
+  "name": "Chess Drill",
+  "prompt": "Endgame drill of the day: one endgame or middlegame position on a board you can tap through, with Show plan and Next buttons. Sharpen closing technique without re-teaching openings.",
+  "look": {
+    "level": 3,
+    "style": "Diagram board",
+    "idea": "Today's endgame position and whose move it is",
+    "hero": "A chess diagram board with the pieces as diagram glyphs",
+    "archetype": "board",
+    "palette": "white card with near-black ink, cream and walnut squares, walnut accent; near-black card in dark mode",
+    "type": "default, name semibold, task and plan in gray"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "level": 2,
+  "use": "personal",
+  "core": "One inspirational or motivational quote at a time, with who said it and where. A new one comes by the clock every 10 minutes, so each glance at the Home Screen tends to show another; Back and Next buttons let the person step through them so none is missed.",
+  "asked": "rotates through cool, inspirational, or motivational sentences or quotes; pull from a large database and pre-fill all of it; rotates pretty quickly so every time I look at the home screen there's a different quote; when I'm not looking it doesn't rotate so I don't miss any good ones",
+  "theme": false,
+  "build": "word",
+  "things": ["a large opening quotation mark", "a typewritten card", "a page of a book", "a chalkboard", "a framed print on a wall", "a torn paper slip"],
+  "ideas": [
+    {
+      "name": "Big quote mark",
+      "body": "A warm cream card. A large faint opening quotation mark sits at the top left as the motif; the quote stands in bold below it, the author in gray under a short rule, and two quiet buttons at the bottom.",
+      "holds": "the quote is the hero, the author line says who and where, the buttons step back and forward",
+      "detail": "no photo, no gradient, no serif",
+      "own": false,
+      "ground": "#FBF6EC, #1F1A14, #B8742B, #F1E7D3, #1E1A15",
+      "type": "default",
+      "rows": "quote in bold, author and source in gray",
+      "fit": 5,
+      "calm": true
+    },
+    {
+      "name": "Chalkboard",
+      "body": "A dark slate ground with the quote in white, the author in a chalk-yellow line, a thin chalk rule between them.",
+      "holds": "the quote is the hero, the author line in the accent",
+      "detail": "no chalk texture, no frame",
+      "own": false,
+      "ground": "#2E3A3A, #FFFFFF, #F2D16B, #3B4848, #1C2424",
+      "type": "default",
+      "rows": "quote in white, author in yellow",
+      "fit": 5,
+      "calm": true
+    },
+    {
+      "name": "Accent bar",
+      "body": "White card, a vertical accent bar at the left of the quote as a pull quote in a magazine; author in gray beneath; buttons at the bottom.",
+      "holds": "the bar marks the quote, the texts hold the words",
+      "detail": "no quotation marks",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1E6FB8, #F4F4F4, #1F1F1F",
+      "type": "default",
+      "rows": "quote bold, author gray",
+      "fit": 5,
+      "calm": true
+    },
+    {
+      "name": "Ink only",
+      "body": "White card, the quote large and bold in ink, the author small in gray, nothing else but the two buttons.",
+      "holds": "texts hold everything",
+      "detail": "no motif",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #1A1A1A, #F4F4F4, #1F1F1F",
+      "type": "default",
+      "rows": "quote bold, author gray",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

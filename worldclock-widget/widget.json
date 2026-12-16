@@ -1,0 +1,21 @@
+{"skill": "c088a724.89302c14", "harness": "1.1", 
+  "name": "World Clock",
+  "prompt": "A world clock that rotates through every major city in the world, shows what time it is there and the weather of that location as it rotates.",
+  "look": {
+    "level": 3,
+    "style": "Sky card",
+    "idea": "Which city is up, the time there, and its weather",
+    "hero": "The time in the city, large, under its name",
+    "archetype": "number",
+    "palette": "the card is the sky of that city: blue by day, rust at dusk and dawn, navy at night, white ink, a yellow weather icon",
+    "type": "default, city bold, time bold"
+  },
+  "hosts": ["api.open-meteo.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": 1 },
+    { "kind": "poll", "origin": "inferred", "minutes": 15 }
+  ]
+}
